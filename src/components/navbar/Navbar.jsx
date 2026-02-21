@@ -1,0 +1,33 @@
+import React from 'react'
+import {links} from '../../Data.jsx'
+import { NavLink } from 'react-router'
+import { RiCloseLine, RiMenuLine } from 'react-icons/ri'
+import './Navbar.css'
+const Navbar = () => {
+  return (
+    <nav className="nav">
+      <div className="nav-menu">
+        <ul className="nav-list grid">
+          {links.map(({name, icon, path} , index) => {
+            return(
+              <li className="nav-item" key={index}>
+                <NavLink to={path} className={({isActive}) => 
+                  isActive ? 'nav-link active-nav' : 'nav-link'}>
+                  {icon}
+
+                  <h3 className='nav-name'>{name}</h3>
+                </NavLink>
+              </li>
+            )
+          })}
+        </ul>
+        <RiCloseLine className='nav-close'/>
+      </div>
+      <div className="nav-toggle">
+        <RiMenuLine/>
+      </div>
+    </nav>
+  )
+}
+
+export default Navbar

@@ -1,0 +1,84 @@
+.home-container{
+    grid-template-columns: 4.75fr 7.25fr;
+    align-items: center;
+    gap: 2rem 10rem;
+    padding: 2.5rem;
+    min-height: 100vh;
+    display: grid;
+}
+.profile-image{
+    height: calc(85vh - 5rem);
+    width: 100%;
+    object-fit: cover;
+    border-radius: 2rem;
+    z-index: 10;
+}
+.home-title{
+    font-size: -webkit-xxx-large;
+    padding-left: 4.25rem;
+    position: relative;
+    color: #07da9a;
+}
+.home-title span{
+    color: #07da9a;
+    font-style: ;
+}
+.home-title::before{
+    content: '';
+    position: absolute;
+    top: 22%;
+    left: 0;
+    width: 40px;
+    height: 4px;
+    border-radius: 0.5rem;
+    background-color: #07da9a;
+}
+.home-description{
+    line-height: 1.75;
+    max-width: 600px;
+    margin-block: 1.5rem 2.5rem;
+}
+.color-block{
+    position: fixed;
+    width: 30%;
+}
+.button{
+    display: inline-block;
+    color: aqua;
+    border: 1px solid #07da9a;
+    padding: 1.25rem 4.5rem 1.25rem 2rem;
+    border-radius: 2rem;
+    font-size: medium;
+    font-weight: 600;
+    position: relative;
+    overflow: hidden;
+    transition: color 0.3s ease;
+}
+.button:hover{
+    color: white;
+}
+.button::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-color: #07da9a;
+    border-radius: inherit;
+    z-index: -10;
+    transform: translateX(100%);
+    transition: transform 0.3s ease;
+}
+.button:hover::before{
+    transform: translateX(0);
+}
+.button-icon{
+    position: absolute;
+    inset: -1px -1px -1px auto;
+    background-color: #07da9a;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    color: white;
+    font-size: 1.5rem;
+    display: grid;
+    place-items: center;
+
+}
